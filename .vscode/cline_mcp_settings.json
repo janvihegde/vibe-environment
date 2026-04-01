@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vibe-ide-execute": {
+      "command": "node",
+      "args": ["mcp/server.js"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

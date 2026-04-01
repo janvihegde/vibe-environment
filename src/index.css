@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    font-size: 18px;
+  }
+  .code-glow {
+    text-shadow: 0 0 10px rgba(74, 225, 131, 0.2);
+  }
+  .neon-glow-primary {
+    box-shadow: 0 0 15px rgba(74, 225, 131, 0.35);
+  }
+  .neon-glow-tertiary {
+    box-shadow: 0 0 12px rgba(127, 197, 255, 0.25);
+  }
+  .neon-border-tertiary {
+    border-color: rgba(127, 197, 255, 0.4);
+    box-shadow: 0 0 8px rgba(127, 197, 255, 0.1);
+  }
+}
+
+/* Intelligent Monolith Theme Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252626;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
